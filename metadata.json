@@ -1,0 +1,6 @@
+{
+  "name": "Draftline",
+  "description": "A minimal live voice transcription textbox powered by Gemini with caret-aware editing and a 1.5-second silent wait before finalizing each phrase.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
